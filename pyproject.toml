@@ -1,0 +1,18 @@
+[project]
+name = "py-milky-types"
+version = "0.1.0"
+description = "A collection of Pydantic types for Milky protocol."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = [
+    "pydantic>=2.12.5",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.28,<0.10.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = "src"
+module-name = "milky_types"

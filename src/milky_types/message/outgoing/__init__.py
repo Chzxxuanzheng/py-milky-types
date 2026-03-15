@@ -1,0 +1,22 @@
+from .message import OutgoingForwardedMessage as OutgoingForwardedMessage
+from .segment import OutgoingSegment as OutgoingSegment
+from .segment import OutgoingSegmentFace as OutgoingSegmentFace
+from .segment import OutgoingSegmentFaceData as OutgoingSegmentFaceData
+from .segment import OutgoingSegmentForward as OutgoingSegmentForward
+from .segment import OutgoingSegmentForwardData as OutgoingSegmentForwardData
+from .segment import OutgoingSegmentImage as OutgoingSegmentImage
+from .segment import OutgoingSegmentImageData as OutgoingSegmentImageData
+from .segment import OutgoingSegmentMention as OutgoingSegmentMention
+from .segment import OutgoingSegmentMentionAll as OutgoingSegmentMentionAll
+from .segment import OutgoingSegmentMentionAllData as OutgoingSegmentMentionAllData
+from .segment import OutgoingSegmentMentionData as OutgoingSegmentMentionData
+from .segment import OutgoingSegmentRecord as OutgoingSegmentRecord
+from .segment import OutgoingSegmentRecordData as OutgoingSegmentRecordData
+from .segment import OutgoingSegmentReply as OutgoingSegmentReply
+from .segment import OutgoingSegmentReplyData as OutgoingSegmentReplyData
+from .segment import OutgoingSegmentText as OutgoingSegmentText
+from .segment import OutgoingSegmentTextData as OutgoingSegmentTextData
+from .segment import OutgoingSegmentVideo as OutgoingSegmentVideo
+from .segment import OutgoingSegmentVideoData as OutgoingSegmentVideoData
+
+OutgoingSegmentForwardData.model_rebuild()
