@@ -33,8 +33,8 @@ def t_int32(
 	default: int | PydanticUndefinedType | None = PydanticUndefined,
 ) -> Any:
 	"""32位整数类型"""
-	return (
-		Field(description=description, default=default, ge=-2147483648, le=2147483647),
+	return Field(
+		description=description, default=default, ge=-2147483648, le=2147483647
 	)
 
 
